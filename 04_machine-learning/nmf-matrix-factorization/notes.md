@@ -19,6 +19,7 @@ NMF 를 처음부터 이해하고, mutational signature·발현 프로그램 분
 | N4 | mutational signature 처음부터 끝까지: VCF → 96칸, 추출, 코사인 짝 맞추기, NNLS 배정, SigProfilerExtractor 와 차이 | `lab04_mutational-signatures.ipynb` | |
 | N5 | 발현 프로그램과 다른 응용: 유전자 × 세포, 정규화, cNMF 의 생각, CN signature | `lab05_expression-programs.ipynb` | |
 | N6 | 재료를 모를 때와 알 때: de novo 추출과 맞추기(refit), SigProfilerExtractor 단계, NMF 는 NLP 방법인가 | `lab06_de-novo-vs-refit.ipynb` | |
+| N7 | SigProfilerExtractor 의 `gmm` 정규화: 히스토그램·로그 눈금 → 정규분포 → 두 정규분포 섞기 → 우도·EM → 반복 깎기로 상한값 → 비율 그대로 줄이기 → 왜 NMF 에 필요한가 → 1.1.24 코드 한 줄씩 | `lab07_gmm-normalization.ipynb` | |
 
 ## 핵심 내용
 
